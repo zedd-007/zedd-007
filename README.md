@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **zachikte2706@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1CrMiUdNMbtzmom0GCbJYu2cp_23EoVOs/view?usp=drive_link](https://drive.google.com/file/d/1CrMiUdNMbtzmom0GCbJYu2cp_23EoVOs/view?usp=drive_link)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1CrMiUdNMbtzmom0GCbJYu2cp_23EoVOs/view?usp=drive_link][https://drive.google.com/file/d/1CrMiUdNMbtzmom0GCbJYu2cp_23EoVOs/view?usp=drive_link](https://drive.google.com/file/d/1lkyw1vSGnt-oKB8mutaAkPt0110UUG-9/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
